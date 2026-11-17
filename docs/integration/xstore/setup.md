@@ -74,10 +74,6 @@ Connect E-commerce stores to sync **store**, **product**, **order**, and **payme
 
 Sync stock items from SQL Account for **product mapping** and **quantity control**.
 
-:::info
-   If an item has been mapped in the **SQL Account E-Commerce module** (using an **Alternative Code**), the mapping information will be used to automatically match the corresponding SKU in X-Store. You do not need to perform the mapping action again in **[Stock](./inventory/stocks.md#map-products)**.
-:::
-
 :::warning
    Ensure your store is mapped to the correct stock item location; otherwise, mapped items will not appear in **Stock Detail**.
 :::
