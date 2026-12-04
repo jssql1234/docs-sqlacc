@@ -41,12 +41,13 @@ Changing the **Start Date** or **End Date** manually clears the selected quick f
 
 ### Custom Date Range and Search
 
-![Find Transaction](../../../static/img/integration/xpos/transaction/transaction.png)
+![Find Transaction](../../../static/img/integration/xpos/transaction/custom-date-range.png)
 
 1. Select a **Start Date** and **End Date** to display transactions within the required period. The list refreshes automatically when either date changes.
-2. Enter a search term to narrow the results within the selected date range. You can search by a partial document number or exact counter number.
-3. Use the clear button in the search field to remove the search term and reload the list.
-4. Use **Previous** and **Next** to move between pages when more results are available.
+2. Dropdown to select a **Payment Method** to search for results containing that payment method.
+3. Enter a search term to narrow the results within the selected date range. You can search by a partial document number or exact counter number.
+4. Use the clear button in the search field to remove the search term and reload the list.
+5. Use **Previous** and **Next** to move between pages when more results are available.
 
 :::note
 The **End Date** cannot be earlier than the **Start Date**. If this happens, XPOS changes the other date to match your selection.
