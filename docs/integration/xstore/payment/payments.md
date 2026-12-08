@@ -24,7 +24,7 @@ The **Overview** page allows you to view and manage all payment details. The num
 
 ## Export CSV Features
 
-Users can export monthly transaction data in CSV format.
+Users can export transaction data in CSV format.
 
 1. Click the **Export CSV** button
 
@@ -34,13 +34,13 @@ Users can export monthly transaction data in CSV format.
 
     - Select a specific store from the dropdown, or leave the default selection as All Stores to export transactions from all stores.
 
-    - Select the desired month and year from the available options.
+    - Select a date range of up to 31 days.
 
     - Click **Export CSV** button to start the export.
 
     ![export-dialog](../../../../static/img/xstore/payments/export-dialog.png)
 
-3. A ZIP file will be downloaded containing separate daily CSV files for each day within the selected month.
+3. A ZIP file will be downloaded containing separate CSV files for each day within the selected date range.
 
 ## General Features
 

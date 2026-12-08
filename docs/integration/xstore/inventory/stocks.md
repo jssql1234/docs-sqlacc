@@ -65,17 +65,25 @@ Mapping platform products to stock items allows you to manage stock and quantity
 
    ![multi-stock-item-auto-map](../../../../static/img/xstore/stocks/multi-stock-item-auto-map.png)
 
-3. A dialog will open and there are two tabs available:
+3. A dialog will open and there are two modes available:
 
-   - **Unmapped Products**: Display products that do not currently have a stock code mapping.
+   - Auto Mapping by **Alternative Code**: For users who have previously mapped products using Alternative Code in the E-Commerce module
 
-   - **Mapped Products**: Display products that already have a mapped stock code.
+   - Auto Mapping by **Stock Item**: Automatically maps products when the Seller SKU matches an existing Stock Item Code.
+
+   ![auto-map-modes](../../../../static/img/xstore/stocks/auto-map-modes.png)
+
+4. There are two tabs available:
+
+   - **Unmapped**: Display products that do not currently have a stock code mapping.
+
+   - **Mapped**: Display products that already have a mapped stock code.
 
    ![auto-map-tabs](../../../../static/img/xstore/stocks/auto-map-tabs.png)
 
    ![auto-map-current-stock-codes](../../../../static/img/xstore/stocks/auto-map-current-stock-codes.png)
 
-4. Both tabs display the products together with their suggested Stock Code and UOM. Users can make changes if necessary by:
+5. Both tabs display the products together with their suggested Stock Code and UOM. Users can make changes if necessary by:
 
    - Selecting a different Stock Code from the dropdown
 
@@ -89,11 +97,11 @@ Mapping platform products to stock items allows you to manage stock and quantity
       UOM must be selected for successful auto-mapping. Products without a selected UOM will be skipped during the mapping process.
    :::
 
-5. Review and confirm that the Stock Code and UOM are correct, then select the products you want to map and click the **Auto Map** button.
+6. Review and confirm that the Stock Code and UOM are correct, then select the products you want to map and click the **Auto Map** button.
 
    ![auto-map-button](../../../../static/img/xstore/stocks/auto-map-button.png)
 
-6. Click the Refresh icon to retrieve the latest product data and update the displayed information.
+7. Click the Refresh icon to retrieve the latest product data and update the displayed information.
 
    ![auto-map-refresh](../../../../static/img/xstore/stocks/auto-map-refresh.png)
 
@@ -130,10 +138,10 @@ Mapping platform products to stock items allows you to manage stock and quantity
 When **Manual** is selected, choose how the new price is set:
 
 | Option          | Description                                           |  
-| --------------- | ----------------------------------------------------- | 
-| **Increase**    | Adds the **Adj** percentage to the **Ref Price**      | 
-| **Decrease**    | Deducts the **Adj** percentage from the **Ref Price** | 
-| **Fixed Value** | Uses the price typed in the **Ref Price** field       | 
+| --------------- | ----------------------------------------------------- |
+| **Increase**    | Adds the **Adj** percentage to the **Ref Price**      |
+| **Decrease**    | Deducts the **Adj** percentage from the **Ref Price** |
+| **Fixed Value** | Uses the price typed in the **Ref Price** field       |
 
 ### Update Quantity
 
@@ -145,7 +153,7 @@ When **Manual** is selected, choose how the new price is set:
 ![update-quantity-inherit](../../../../static/img/xstore/stocks/update-quantity-inherit.png)
 
 :::info
-Products with an **unknown location** or **untracked quantity** will not be updated. 
+Products with an **unknown location** or **untracked quantity** will not be updated.
 :::
 
 ### Update Results
