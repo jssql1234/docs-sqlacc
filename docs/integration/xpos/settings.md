@@ -1,5 +1,5 @@
 ---
-sidebar_position: 7
+sidebar_position: 8
 title: Settings
 description: A guide on settings in X-Pos Terminal
 slug: /integration/xpos/terminal/settings

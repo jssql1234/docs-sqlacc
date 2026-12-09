@@ -1,5 +1,5 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 title: Others
 description: A guide on other information in X-Pos Terminal
 slug: /integration/xpos/terminal/others
