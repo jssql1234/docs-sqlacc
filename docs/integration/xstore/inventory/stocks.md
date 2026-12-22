@@ -54,7 +54,7 @@ Mapping platform products to stock items allows you to manage stock and quantity
 
    :::info
    Ensure your store is mapped to the correct stock item location, or mapped items will fall under **Unknown Location**.
-   To map the location code, please refer to **[Setup](../setup.md#step-4-code-mapping)**
+   To map the location code, please refer to **[Setup](../setup.md#step-6-code-mapping)**
    :::
 
 ### Automap Stock Item

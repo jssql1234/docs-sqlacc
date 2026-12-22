@@ -70,7 +70,49 @@ Connect E-commerce stores to sync **store**, **product**, **order**, and **payme
 
     ![save-key](../../../static/img/xstore/setup/save-key.png)
 
-### Step 4: Sync Stock Items from SQL Account
+### Step 4: Set X-Store Conversion Date
+
+The **X-Store Conversion Date** is the date your company starts using X-Store to manage orders. Orders created before this date are treated as already deducted from your stock in SQL Account, so their quantity is **not included** in the stock quantity calculation.
+
+:::warning
+   Check this date before you sync orders, as an incorrect date results in incorrect stock quantities:
+
+   - **Too early**: old orders may be deducted twice, so the stock quantity is lower than the actual quantity.
+   - **Too late**: some orders are not deducted, so the stock quantity is higher than the actual quantity and you may oversell.
+:::
+
+1. Click **Settings > Company** in the sidebar
+
+    ![company-sidebar](../../../static/img/xstore/setup/company-setting.png)
+
+2. In the **Company Setting** section, click **Edit**
+
+    ![company-x-store-conversion](../../../static/img/xstore/setup/company-x-store-conversion.png)
+
+3. Select the **X-Store Conversion Date**. This field is required and is filled in automatically, usually with the date your company was created in X-Store
+
+    <!-- ![xstore-conversion-date](../../../static/img/xstore/setup/xstore-conversion-date.png) -->
+
+4. Click **Save**, then click **Continue** to confirm
+
+:::info
+**What This Date Affects**
+
+- **Stock quantity**: the quantity of orders created before this date is not included in the calculation.
+- **Order and payment sync**: dates before this date cannot be selected in the [Sync Dialog](#sync-order--payment-data). Older orders may still be synced if they were updated or paid after this date, but their quantity is not included.
+
+This date is separate from the **System Conversion Date**, which is used when posting to SQL Account.
+:::
+
+#### Update X-Store Conversion Date
+
+You can update the date at any time by repeating the steps above. The new date applies to later stock calculations and syncs. Orders that have already been synced are not removed.
+
+:::warning
+   Do not select a future date. Otherwise, the quantity of orders created before it will not be deducted from your stock.
+:::
+
+### Step 5: Sync Stock Items from SQL Account
 
 Sync stock items from SQL Account for **product mapping** and **quantity control**.
 
@@ -105,12 +147,12 @@ Sync stock items from SQL Account for **product mapping** and **quantity control
    Failed items can be retried individually. Learn more in **[Retry Sync](#retry-sync)**.
 :::
 
-### Step 5: Code Mapping
+### Step 6: Code Mapping
 
 Code mapping links the required SQL Account codes to the corresponding codes used for [**Post Order**](settings.md#post-order). These include **Location**, **Project**, **Voucher**, **Discount**, **Shipping**, **Transaction**, **Payment**, and **Customer** codes.
 
 :::info
-   Ensure that the **Voucher**, **Discount**, **Shipping**, and **Transaction** codes have been synced in [**Step 4**](#step-4-sync-stock-items-from-sql-account) so that they are available in the dropdown menu.
+   Ensure that the **Voucher**, **Discount**, **Shipping**, and **Transaction** codes have been synced in [**Step 5**](#step-5-sync-stock-items-from-sql-account) so that they are available in the dropdown menu.
 :::
 
 1. Click **Stores** in the sidebar
@@ -198,7 +240,7 @@ Order and Payment data are synced together using the same Sync Dialog. The dialo
        - **Sync by Created Date**: sync the orders based on the order creation date
        - **Sync by Updated Date**: sync the orders based on the order's latest updated date
        - **Sync by Payment Date**: sync the orders based on the order's settlement date (Shopify and WooCommerce stores are disabled in this mode)
-    2. Set the **Date Range** for the data you want to sync. Use **Quick Select** to auto-fill common ranges
+    2. Set the **Date Range** for the data you want to sync. Use **Quick Select** to auto-fill common ranges. Dates before the [**X-Store Conversion Date**](#step-4-set-x-store-conversion-date) cannot be selected
     3. Select the checkboxes to choose stores
     4. Click **Sync Selected** to start the sync
 
