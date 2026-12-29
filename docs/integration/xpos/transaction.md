@@ -25,6 +25,9 @@ By default, XPOS displays transactions for the current day.
 
 ![Quick Filter](../../../static/img/integration/xpos/transaction/quick-filter.png)
 
+#### Quick Filter - Voided
+![Quick Filter Voided](../../../static/img/integration/xpos/transaction/quick-filter-voided.png)
+
 Use **Quick Filter** to display transactions from a commonly used date range without entering the dates manually.
 
 | Quick filter | Date range |
@@ -32,6 +35,7 @@ Use **Quick Filter** to display transactions from a commonly used date range wit
 | **Today** | From the start to the end of the current day |
 | **This Week** | From the first to the last day of the current week |
 | **This Month** | From the first to the last day of the current month |
+| **Voided** | Shows only voided transactions. Select **Voided** again to turn off this filter. |
 
 :::note
 
