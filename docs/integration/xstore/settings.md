@@ -61,7 +61,11 @@ You can click **Test Connection** to verify the connection with the SQL Account 
 
 #### Company Setting
 
-Enable specific company features, such as **Auto Synchronize Quantity to Platform**. You can also set your default **Post Order Option** to either *Manual Post* or *Post All*. In addition, you can choose which date is used as the **Post Date (Invoice & Credit Note)**: *Shipped Date*, *Created Date*, *Payment Date*.
+Enable company-specific features:
+
+1. **Auto Synchronize Quantity to Platform**: Automatically updates the quantity in your platform stores when inventory stock changes.*
+2. **Post Order Option**: Sets the default posting option to either **Manual Post** or **Post All**. This option is used in the *Post Orders Module*.
+3. **Post Date (Invoice & Credit Note)**: Sets either the **Shipped Date** or **First Payment Date** as the document date for invoices and credit notes. If **First Payment Date** is selected, the [Post Orders Module](#post-order) only displays orders that have a payment date.
 
 ![company-sync](../../../static/img/xstore/settings/company-sync.png)
 

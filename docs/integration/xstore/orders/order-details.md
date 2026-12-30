@@ -19,6 +19,8 @@ The Order Details interface allows you to:
 - View order information
 - Perform order actions (cancel, return, refund)
 - Map order items to stock items
+- Track Package Information
+- Print Customer Invoice
 
 :::info
 **Quick Feature:** Use the mapping button to quickly link order items to your stock items directly from this page.
