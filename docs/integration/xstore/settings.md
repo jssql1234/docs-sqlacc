@@ -348,11 +348,13 @@ If you don't want an order in the **Unposted** tab to be posted, you can mark it
 
 ## Customize Template
 
-The customization feature provides two template options:
+The customization feature provides three template options:
 
 - Picking List – Customize the appearance and information displayed on the Picking List.
 
-- AWB + Picking List – Customize the Picking List settings when generating both the Air Waybill (AWB) and Picking List.
+- Shipping Label (AWB) – Customize the Picking List settings when generating both the Air Waybill (AWB) and Picking List.
+
+- Customer Invoice - Customize the appearance and information displayed on the Customer Invoice
 
 1. Click **Settings > Customize Template** in the sidebar
 
@@ -362,15 +364,15 @@ The customization feature provides two template options:
 
    ![customize-types](../../../static/img/xstore/settings/customize-types.png)
 
-3. Customize the template and click **Apply** to preview how the Picking List will look with the selected settings. Once satisfied with the changes, click **Save** to save the customized template settings.
+3. Customize the template and click **Apply** to preview how the Picking List/Customer Invoice will look with the selected settings. Once satisfied with the changes, click **Save** to save the customized template settings.
 
    ![customize-btn](../../../static/img/xstore/settings/customize-btn.png)
 
-4. When Customize AWB + Picking List is selected, an AWB Only toggle is available. This setting determines what will be generated when printing orders.
+4. When Customize Shipping Label (AWB) is selected, a With Picking List toggle will be available. This setting determines whether the printed document includes only the Shipping Label (AWB) or both the Shipping Label (AWB) and Picking List.
 
-   - Enabled: Only AWB will be generated. The Picking List will not be included.
+   - Enabled: Both the AWB and Picking List will be generated together. The Picking List will follow your saved customization settings.
 
-   - Disabled: Both the AWB and Picking List will be generated together. The Picking List will follow your saved customization settings.
+   - Disabled: Only AWB will be generated. The Picking List will not be included.
 
    :::note
    Only the Picking List can be customized. The AWB layout and content cannot be modified through this customization feature.
