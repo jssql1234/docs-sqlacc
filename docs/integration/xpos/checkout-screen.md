@@ -8,6 +8,10 @@ tags: ["SQL Account", "Integration", "X-Pos", "Checkout Screen"]
 
 The Checkout screen is the primary workspace of the POS system where users perform sales transactions. It provides a complete set of tools for managing the sales process, including item entry, cart management, pricing, discounts, and payment processing.
 
+:::note
+Checkout is blocked if **Default Customer Code** is missing. In SQL Account, go to **POS → Maintain POS Settings**, open the terminal's POS settings profile, and set **Default Customer Code** under **Posting → Code Mapping**. Save the profile and synchronize the XPOS terminal.
+:::
+
 ## Common Checkout Screen Structure
 
 ![classic-checkout](../../../static/img/integration/xpos/checkout/classic-checkout.png)

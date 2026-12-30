@@ -44,7 +44,7 @@ The browse screen displays the profile code, description, and active status. The
 
 | Setting | Description |
 | --- | --- |
-| **Default Customer Code** | Customer code used for POS cash sales when no customer is selected. |
+| **Default Customer Code** | Customer code used for POS cash sales when no customer is selected. Set this code before using Checkout in XPOS.|
 | **Default Price Tag** | Price tag used as the default selling price source. |
 | **Default Custom Item Code** | Item code used when a cashier enters a custom or non-catalogue item. |
 | **Default Promotion Item Code** | Item code used to group the promotion items. |

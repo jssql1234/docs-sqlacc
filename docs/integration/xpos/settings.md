@@ -349,7 +349,7 @@ Click **Advanced → Maintain Database**
 
     ![advanced-maintain-database-version-1](../../../static/img/integration/xpos/setting/advanced-maintain-database-version-1.png)
 
-2. The current database version is displayed under **Current Database**
+2. The version currently in use appears under **Current Database** and is marked **Current Use** in **Available Versions**.
 
 3. Select the required version from **Available Versions**
 
